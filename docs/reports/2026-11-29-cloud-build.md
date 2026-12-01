@@ -1,3 +1,5 @@
+<div class="gd-doc-hero"><div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / ARCHIVE</span></div><p class="gd-doc-kicker">АРХИВ / BUILD PIPELINE</p><p class="gd-doc-lead">История перехода на облачную сборку Android через GitHub Actions.</p><div class="gd-doc-hero-line"></div></div>
+
 <!-- Архивный документ: исходный материал сохранён в приёмной проекта. -->
 
 # ПРОЕКТ «ГДЕ ДВЕРЬ?» — ОБНОВЛЁННАЯ ПЕРЕДАЧА В СЛЕДУЮЩИЙ ЧАТ
