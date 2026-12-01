@@ -20,8 +20,14 @@ plugins:
 nav:
   - Главная: index.md
   - История проекта: history.md
-  - Отчёты: reports/index.md
-  - Архитектура: architecture/index.md
+  - Отчёты:
+      - Обзор: reports/index.md
+      - Передача от 28 ноября: reports/2026-11-28-handoff.md
+      - Облачная сборка от 29 ноября: reports/2026-11-29-cloud-build.md
+      - Отчёт 30 ноября — 1 декабря: reports/2026-11-30-12-01-progress.md
+  - Архитектура:
+      - Обзор: architecture/index.md
+      - Техническое задание 30 ноября: architecture/2026-11-30-technical-spec.md
   - База данных: database/index.md
   - Безопасность: security/index.md
   - Планы: plans/index.md
