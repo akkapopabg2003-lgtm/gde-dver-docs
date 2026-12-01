@@ -1,0 +1,33 @@
+site_name: «Где дверь?» — Документация
+site_description: История разработки, архитектура и техническая документация проекта «Где дверь?»
+site_url: https://akkapopabg2003-lgtm.github.io/gde-dver-docs/
+repo_url: https://github.com/akkapopabg2003-lgtm/gde-dver-docs
+
+theme:
+  name: material
+  language: ru
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.indexes
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+plugins:
+  - search
+
+nav:
+  - Главная: index.md
+  - История проекта: history.md
+  - Отчёты: reports/index.md
+  - Архитектура: architecture/index.md
+  - База данных: database/index.md
+  - Безопасность: security/index.md
+  - Планы: plans/index.md
+
+markdown_extensions:
+  - tables
+  - admonition
+  - toc:
+      permalink: true
