@@ -25,6 +25,7 @@ nav:
   - База данных: database/index.md
   - Безопасность: security/index.md
   - Планы: plans/index.md
+  - Умная приёмная: intake/index.md
 
 markdown_extensions:
   - tables
