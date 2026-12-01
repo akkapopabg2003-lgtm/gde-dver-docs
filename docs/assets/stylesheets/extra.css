@@ -1,3 +1,41 @@
+/* Тёплая красная палитра: спокойный кирпично-красный вместо холодного голубого. */
+:root,
+[data-md-color-scheme="default"] {
+  --md-primary-fg-color: #a3474d;
+  --md-primary-fg-color--light: #bd686d;
+  --md-primary-fg-color--dark: #87373e;
+  --md-accent-fg-color: #bd6871;
+  --md-default-bg-color: #fffaf8;
+  --md-default-fg-color: #30292a;
+  --md-typeset-a-color: #9d4149;
+  --md-code-bg-color: #f7efed;
+}
+
+[data-md-color-scheme="slate"] {
+  --md-primary-fg-color: #a84d55;
+  --md-primary-fg-color--light: #c4747b;
+  --md-primary-fg-color--dark: #873941;
+  --md-accent-fg-color: #d1848b;
+  --md-default-bg-color: #211d1e;
+  --md-default-fg-color: #eee5e4;
+  --md-typeset-a-color: #e29aa0;
+  --md-code-bg-color: #2b2526;
+}
+
+.md-header,
+.md-tabs {
+  background-color: var(--md-primary-fg-color);
+}
+
+.md-typeset a {
+  text-decoration-color: color-mix(in srgb, currentColor 35%, transparent);
+}
+
+.md-typeset a:hover {
+  color: var(--md-accent-fg-color);
+}
+
+/* Стили формы приёмной проекта. */
 .intake-panel {
   max-width: 720px;
   margin: 1.5rem auto;
