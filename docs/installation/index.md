@@ -1,9 +1,4 @@
-<div class="gd-doc-hero">
-  <div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / 1.3</span></div>
-  <p class="gd-doc-kicker">РЕЛИЗЫ / ANDROID</p>
-  <p class="gd-doc-lead">Каждая версия получает собственную запись. Никаких подмен старых APK и никаких обещаний до проверки.</p>
-  <div class="gd-doc-hero-line"></div>
-</div>
+<div class="gd-doc-hero"><div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / 1.3</span></div><p class="gd-doc-kicker">РЕЛИЗЫ / ANDROID</p><p class="gd-doc-lead">Каждая версия получает собственную запись. Никаких подмен старых APK и никаких обещаний до проверки.</p><div class="gd-doc-hero-line"></div></div>
 
 # Установка «Где дверь?»
 
