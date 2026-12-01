@@ -120,3 +120,75 @@
 .intake-panel [hidden] {
   display: none !important;
 }
+
+
+/* Аккаунт и список материалов в приёмной. */
+.intake-account,
+.intake-list-heading {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.intake-account {
+  padding: .8rem 1rem;
+  border-radius: 10px;
+  background: var(--md-code-bg-color);
+}
+.intake-panel button:disabled {
+  opacity: .55;
+  cursor: wait;
+}
+.intake-panel .intake-secondary {
+  background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color);
+  border: 1px solid var(--md-default-fg-color--lightest);
+}
+.intake-list-heading h2 {
+  margin: 0;
+}
+.intake-item {
+  margin: 1rem 0;
+  padding: 1rem;
+  border: 1px solid var(--md-default-fg-color--lightest);
+  border-radius: 12px;
+}
+.intake-item h3 {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+.intake-item-meta {
+  color: var(--md-default-fg-color--light);
+  font-size: .85rem;
+}
+.intake-item summary {
+  cursor: pointer;
+  font-weight: 600;
+  color: var(--md-typeset-a-color);
+}
+.intake-item-content {
+  max-height: 28rem;
+  overflow: auto;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  padding: .9rem;
+  border-radius: 8px;
+  background: var(--md-code-bg-color);
+  color: var(--md-default-fg-color);
+  font: inherit;
+}
+.intake-panel input[type="file"] {
+  display: block;
+  max-width: 100%;
+  margin: .5rem 0;
+}
+@media (max-width: 600px) {
+  .intake-panel {
+    margin: 1rem -0.5rem;
+    padding: 1rem;
+  }
+  .intake-account {
+    align-items: flex-start;
+  }
+}
