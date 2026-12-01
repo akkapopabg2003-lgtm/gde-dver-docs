@@ -240,20 +240,22 @@ document.querySelector('#intake-file-form').addEventListener('submit', async (ev
     return;
   }
 
+  event.target.reset();
+  message('Файл успешно загружен.');
+  await loadItems();
+});
 
+supabase.auth.onAuthStateChange((_event, session) => {
+  const user = session?.user || null;
+  showWorkspace(user);
+  if (user) {
+    loadItems().catch((error) => {
+      message('Не удалось обновить список: ' + error.message);
+    });
+  }
+});
 
-
-
-
-cd ~/projects/gde-dver-docs && cat > docs/intake/index.md <<'EOF'
-# Умная приёмная
-
-Здесь можно передавать материалы для развития и документирования проекта «Где дверь?».
-
-После входа в аккаунт можно отправлять текстовые материалы и загружать документы.
-
-Все материалы сохраняются в закрытом хранилище. Они не публикуются автоматически: перед добавлением в открытую документацию потребуется проверка и подтверждение.
-
-<div id="intake-app">
-  <p>Загружается приёмная…</p>
-</div>
+refreshSession().catch((error) => {
+  message('Ошибка запуска приёмной: ' + error.message);
+  console.error('Intake initialization error:', error);
+});
