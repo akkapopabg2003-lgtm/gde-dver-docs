@@ -40,7 +40,7 @@ jobs:
           path.write_text("window.SUPABASE_CONFIG = " + json.dumps({
               "url": url,
               "anonKey": key
-          }) + ";\\n")
+          }) + ";" + chr(10))
           PYCONFIG
       - run: mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3
