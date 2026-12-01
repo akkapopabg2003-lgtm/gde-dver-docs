@@ -23,6 +23,25 @@ jobs:
         with:
           python-version: '3.x'
       - run: pip install mkdocs-material
+      - name: Configure Supabase client
+        env:
+          SUPABASE_URL: ${{ secrets.DOCS_SUPABASE_URL }}
+          SUPABASE_ANON_KEY: ${{ secrets.DOCS_SUPABASE_ANON_KEY }}
+        run: |
+          python - <<'PYCONFIG'
+          import json, os
+          from pathlib import Path
+          url = os.environ.get("SUPABASE_URL", "")
+          key = os.environ.get("SUPABASE_ANON_KEY", "")
+          if not url or not key:
+              raise SystemExit("Supabase secrets are missing")
+          path = Path("docs/assets/javascripts/supabase-config.js")
+          path.parent.mkdir(parents=True, exist_ok=True)
+          path.write_text("window.SUPABASE_CONFIG = " + json.dumps({
+              "url": url,
+              "anonKey": key
+          }) + ";\\n")
+          PYCONFIG
       - run: mkdocs build --strict
       - uses: actions/upload-pages-artifact@v3
         with:

@@ -19,6 +19,8 @@ create table if not exists public.docs_intake_items (
 
 alter table public.docs_intake_items enable row level security;
 
+grant select, insert, update, delete on public.docs_intake_items to authenticated;
+
 drop policy if exists "Users read own intake" on public.docs_intake_items;
 create policy "Users read own intake"
 on public.docs_intake_items for select
