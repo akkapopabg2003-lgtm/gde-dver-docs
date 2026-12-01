@@ -61,6 +61,7 @@ extra_javascript:
   - assets/javascripts/supabase-config.js
   - path: assets/javascripts/intake.js
     type: module
+  - assets/javascripts/site-effects.js
 
 extra_css:
   - assets/stylesheets/extra.css
