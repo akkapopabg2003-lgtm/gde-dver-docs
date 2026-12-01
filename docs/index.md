@@ -1,26 +1,62 @@
-# «Где дверь?» — центр проекта
+<div class="gd-hero" id="top">
+  <div class="gd-hero-noise" aria-hidden="true"></div>
+  <div class="gd-hero-topline"><span>INDEPENDENT DIGITAL ECOSYSTEM</span><span class="gd-live"><i></i> PROJECT IN MOTION</span></div>
+  <div class="gd-hero-main">
+    <div class="gd-kicker"><span class="gd-kicker-line"></span> НЕ ПРОСТО ПРИЛОЖЕНИЕ. СВОЯ ВСЕЛЕННАЯ.</div>
+    <h1 class="gd-wordmark">ГДЕ<br><em>ДВЕРЬ?</em><span class="gd-wordmark-dot">.</span></h1>
+    <p class="gd-hero-copy">Место, где общение, идеи и повседневная жизнь<br class="gd-desktop"> собираются в одну цифровую среду.</p>
+    <div class="gd-hero-actions">
+      <a class="gd-button gd-button-red" href="plans/v1.3-roadmap/">Исследовать проект <span>↗</span></a>
+      <a class="gd-button gd-button-ghost" href="installation/">Установка <span>↓</span></a>
+    </div>
+  </div>
+  <div class="gd-hero-bottom"><span>BUILT WITH INTENTION</span><span>01 — 03 / 2026</span><span>SCROLL TO EXPLORE ↓</span></div>
+  <div class="gd-orbit gd-orbit-one" aria-hidden="true"></div><div class="gd-orbit gd-orbit-two" aria-hidden="true"></div>
+</div>
 
-Добро пожаловать в публичный центр проекта. Здесь собраны согласованные планы, история разработки, архитектура, технические отчёты и установочные версии приложения.
+<section class="gd-intro gd-reveal">
+  <div class="gd-section-index">[ 001 / THE IDEA ]</div>
+  <div><p class="gd-eyebrow">НАША ИДЕЯ</p><h2>Открыть дверь<br>в <span>своё.</span></h2></div>
+  <p class="gd-intro-text">«Где дверь?» развивается как самостоятельная платформа: мессенджер, социальная лента, профили и полезные приложения — в одной системе. Не набор случайных функций, а цельный продукт, который растёт вместе с людьми.</p>
+</section>
 
-## Версия 1.3
+<section class="gd-module-section">
+  <div class="gd-section-heading gd-reveal"><div><p class="gd-eyebrow">[ 002 / EXPLORE ]</p><h2>Четыре двери.<br><span>Одна система.</span></h2></div><p>Выбери направление —<br>и загляни внутрь.</p></div>
+  <div class="gd-module-grid">
+    <a class="gd-module gd-module-feature gd-reveal" href="plans/v1.3-roadmap/#3-лентa">
+      <span class="gd-module-no">01 / SOCIAL</span><span class="gd-module-symbol">↗</span><div><h3>Лента</h3><p>Публикации, фото, видео, подписки и сообщества.</p></div><span class="gd-module-link">ОТКРЫТЬ РАЗДЕЛ ↗</span>
+    </a>
+    <a class="gd-module gd-reveal" href="plans/v1.3-roadmap/#4-мессенджер">
+      <span class="gd-module-no">02 / MESSENGER</span><span class="gd-module-symbol">⌁</span><div><h3>Чат</h3><p>Личные диалоги, группы, каналы и приватность.</p></div><span class="gd-module-link">ОТКРЫТЬ РАЗДЕЛ ↗</span>
+    </a>
+    <a class="gd-module gd-reveal" href="plans/v1.3-roadmap/#9-приложения-и-каталог">
+      <span class="gd-module-no">03 / TOOLS</span><span class="gd-module-symbol">✳</span><div><h3>Приложения</h3><p>Музыка, календарь, финансы, заметки и пространства.</p></div><span class="gd-module-link">ОТКРЫТЬ РАЗДЕЛ ↗</span>
+    </a>
+    <a class="gd-module gd-module-profile gd-reveal" href="plans/v1.3-roadmap/#6-профиль-и-социальные-связи">
+      <span class="gd-module-no">04 / IDENTITY</span><span class="gd-module-symbol">◉</span><div><h3>Профиль</h3><p>Твоя страница, твои правила и свобода оформления.</p></div><span class="gd-module-link">ОТКРЫТЬ РАЗДЕЛ ↗</span>
+    </a>
+  </div>
+</section>
 
-- [Полный план версии 1.3](plans/v1.3-roadmap.md) — всё согласованное и запланированное.
-- [Журнал изменений 1.3](reports/v1.3-changelog.md) — решения, выполненные работы и подтверждённые проверки.
-- [Установка](installation/index.md) — архив версий APK и список изменений каждого выпуска.
+<section class="gd-release gd-reveal">
+  <div class="gd-release-stamp">VERSION<br><strong>1.3</strong></div>
+  <div class="gd-release-copy"><p class="gd-eyebrow">[ 003 / THE NEXT CHAPTER ]</p><h2>Следующая глава<br><span>уже пишется.</span></h2><p>Новая архитектура, новый интерфейс и большой путь к собственной платформе. Здесь можно следить за каждым решением и изменением.</p><a class="gd-text-link" href="reports/v1.3-changelog/">СЛЕДИТЬ ЗА ИЗМЕНЕНИЯМИ <span>↗</span></a></div>
+  <div class="gd-release-art" aria-hidden="true"><div class="gd-ring gd-ring-a"></div><div class="gd-ring gd-ring-b"></div><div class="gd-ring gd-ring-c"></div><span>1.3</span></div>
+</section>
 
-## Документация проекта
+<section class="gd-archive gd-reveal">
+  <div><p class="gd-eyebrow">[ 004 / ALWAYS EVOLVING ]</p><h2>Всё важное.<br><span>В одном месте.</span></h2><p class="gd-archive-copy">Планы, история решений, технические материалы и установочные файлы. Ничего не теряется между обновлениями.</p></div>
+  <div class="gd-archive-links">
+    <a href="plans/v1.3-roadmap/"><span>01</span><strong>Полный план 1.3</strong><i>↗</i></a>
+    <a href="reports/v1.3-changelog/"><span>02</span><strong>Журнал изменений</strong><i>↗</i></a>
+    <a href="installation/"><span>03</span><strong>Установка и версии APK</strong><i>↗</i></a>
+    <a href="architecture/"><span>04</span><strong>Архитектура проекта</strong><i>↗</i></a>
+    <a href="reports/"><span>05</span><strong>Отчёты разработки</strong><i>↗</i></a>
+  </div>
+</section>
 
-- [Дорожная карта продукта от 1 декабря](plans/2026-12-01-product-roadmap.md)
-- [Архитектура и техническое задание](architecture/index.md)
-- [История проекта](history.md)
-- [Отчёты о разработке](reports/index.md)
-- [База данных](database/index.md)
-- [Безопасность](security/index.md)
-- [Планы](plans/index.md)
-- [Умная приёмная материалов](intake/index.md)
-
-## Как читать статусы
-
-«Согласовано» означает, что решение утверждено. «Запланировано» — функция входит в план. «В разработке» — над ней ведётся работа. «Реализовано» и «Проверено» ставятся только после фактического изменения кода и соответствующей проверки.
-
-Документы сохраняют историю. Более поздние подтверждённые отчёты уточняют текущее состояние, а планы не являются доказательством готовности функций.
+<footer class="gd-footer">
+  <div class="gd-footer-mark">ГД<span>Д</span>?</div>
+  <div><p>СВОЯ СИСТЕМА. СВОИ ПРАВИЛА. СВОЯ ДВЕРЬ.</p><span>«Где дверь?» — проект в развитии · 2026</span></div>
+  <a href="#top" class="gd-back-top" aria-label="Наверх">↑</a>
+</footer>
