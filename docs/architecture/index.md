@@ -1,9 +1,4 @@
-<div class="gd-doc-hero">
-  <div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / 1.3</span></div>
-  <p class="gd-doc-kicker">СИСТЕМА / ARCHITECTURE</p>
-  <p class="gd-doc-lead">Архитектура должна поддерживать рост продукта, не превращая каждую новую функцию в отдельный хаос.</p>
-  <div class="gd-doc-hero-line"></div>
-</div>
+<div class="gd-doc-hero"><div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / 1.3</span></div><p class="gd-doc-kicker">СИСТЕМА / ARCHITECTURE</p><p class="gd-doc-lead">Архитектура должна поддерживать рост продукта, не превращая каждую новую функцию в отдельный хаос.</p><div class="gd-doc-hero-line"></div></div>
 
 # Архитектура проекта
 
