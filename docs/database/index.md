@@ -1,9 +1,4 @@
-<div class="gd-doc-hero">
-  <div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / 1.3</span></div>
-  <p class="gd-doc-kicker">ДАННЫЕ / DATABASE</p>
-  <p class="gd-doc-lead">Структура базы — фундамент аккаунтов, переписок, публикаций и совместных пространств.</p>
-  <div class="gd-doc-hero-line"></div>
-</div>
+<div class="gd-doc-hero"><div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / 1.3</span></div><p class="gd-doc-kicker">ДАННЫЕ / DATABASE</p><p class="gd-doc-lead">Структура базы — фундамент аккаунтов, переписок, публикаций и совместных пространств.</p><div class="gd-doc-hero-line"></div></div>
 
 # База данных
 
