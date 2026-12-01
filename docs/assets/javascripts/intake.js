@@ -1,7 +1,24 @@
-import { createClient } from 'https://esm.sh/@supabase/supabase-js@2';
+const root = document.querySelector('#intake-app');
+
+window.addEventListener('error', (event) => {
+  if (root) root.textContent = 'Ошибка JavaScript: ' + event.message;
+});
+
+window.addEventListener('unhandledrejection', (event) => {
+  if (root) root.textContent = 'Ошибка выполнения: ' + (event.reason?.message || event.reason);
+});
+
+let createClient;
+
+try {
+  ({ createClient } = await import('https://esm.sh/@supabase/supabase-js@2'));
+} catch (error) {
+  console.error('Supabase library loading error:', error);
+  if (root) root.textContent = 'Не удалось загрузить библиотеку Supabase: ' + error.message;
+  throw error;
+}
 
 const config = window.SUPABASE_CONFIG;
-const root = document.querySelector('#intake-app');
 
 if (!config?.url || !config?.anonKey) {
   if (root) root.textContent = 'Не удалось загрузить настройки подключения.';
