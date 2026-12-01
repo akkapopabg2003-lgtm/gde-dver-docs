@@ -10,6 +10,9 @@ theme:
     - scheme: default
       primary: red
       accent: pink
+      toggle:
+        icon: material/weather-night
+        name: Переключить на тёмную тему
     - scheme: slate
       primary: red
       accent: pink
