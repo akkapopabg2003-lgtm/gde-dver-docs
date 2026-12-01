@@ -6,6 +6,16 @@ repo_url: https://github.com/akkapopabg2003-lgtm/gde-dver-docs
 theme:
   name: material
   language: ru
+  palette:
+    - scheme: default
+      primary: red
+      accent: pink
+    - scheme: slate
+      primary: red
+      accent: pink
+      toggle:
+        icon: material/weather-sunny
+        name: Переключить на светлую тему
   features:
     - navigation.tabs
     - navigation.sections
@@ -19,6 +29,7 @@ plugins:
 
 nav:
   - Главная: index.md
+  - Дорожная карта: plans/2026-12-01-product-roadmap.md
   - История проекта: history.md
   - Отчёты:
       - Обзор: reports/index.md
