@@ -1,3 +1,5 @@
+<div class="gd-doc-hero"><div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / ARCHIVE</span></div><p class="gd-doc-kicker">ПРИЁМНАЯ / PRIVATE INTAKE</p><p class="gd-doc-lead">Закрытое место для передачи заметок и файлов. Материалы доступны только владельцу аккаунта.</p><div class="gd-doc-hero-line"></div></div>
+
 # Умная приёмная
 
 Приватное пространство для передачи материалов, связанных с проектом «Где дверь?».
