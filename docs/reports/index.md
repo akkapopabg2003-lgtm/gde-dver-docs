@@ -1,9 +1,4 @@
-<div class="gd-doc-hero">
-  <div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / 1.3</span></div>
-  <p class="gd-doc-kicker">РАЗРАБОТКА / CHANGELOG</p>
-  <p class="gd-doc-lead">Прозрачная история: решения, технические результаты, ошибки, исправления и подтверждённые сборки.</p>
-  <div class="gd-doc-hero-line"></div>
-</div>
+<div class="gd-doc-hero"><div class="gd-doc-topline"><span>ГДЕ ДВЕРЬ? / ДОКУМЕНТАЦИЯ</span><span class="gd-doc-accent">01 — 2026 / 1.3</span></div><p class="gd-doc-kicker">РАЗРАБОТКА / CHANGELOG</p><p class="gd-doc-lead">Прозрачная история: решения, технические результаты, ошибки, исправления и подтверждённые сборки.</p><div class="gd-doc-hero-line"></div></div>
 
 # Отчёты о разработке
 
