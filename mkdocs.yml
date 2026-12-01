@@ -1,5 +1,5 @@
 site_name: «Где дверь?» — Документация
-site_description: История разработки, архитектура и техническая документация проекта «Где дверь?»
+site_description: История разработки, архитектура и документация проекта «Где дверь?»
 site_url: https://akkapopabg2003-lgtm.github.io/gde-dver-docs/
 repo_url: https://github.com/akkapopabg2003-lgtm/gde-dver-docs
 
@@ -32,7 +32,11 @@ plugins:
 
 nav:
   - Главная: index.md
-  - Версия 1.3:\n      - Обзор и план: plans/v1.3-roadmap.md\n      - Журнал изменений: reports/v1.3-changelog.md\n      - Скачать APK: downloads/index.md\n  - Дорожная карта: plans/2026-12-01-product-roadmap.md
+  - Версия 1.3:
+      - Полный план: plans/v1.3-roadmap.md
+      - Журнал изменений: reports/v1.3-changelog.md
+  - Установка: installation/index.md
+  - Дорожная карта: plans/2026-12-01-product-roadmap.md
   - История проекта: history.md
   - Отчёты:
       - Обзор: reports/index.md
