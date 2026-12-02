@@ -26,12 +26,14 @@
 ### Версия 1.3.0
 
 <div class="gd-release-card gd-release-card-next">
-  <div class="gd-release-card-head"><span class="gd-version">1.3.0</span><span class="gd-status-chip gd-status-chip-pending">В разработке</span></div>
-  <p>Новая линия приложения. Публикация будет добавлена только после успешной сборки и проверок.</p>
+  <div class="gd-release-card-head"><span class="gd-version">1.3.0</span><span class="gd-status-chip">CI: успешно · публичный релиз ожидает проверок</span></div>
+  <p>Новая линия приложения. Первая Android-сборка 1.3.0 успешно создана в CI; APK извлечён из артефакта и проверен как Android package. Публичный релиз пока не опубликован: впереди проверка установки и основных сценариев.</p>
   <ul>
-    <li>— APK: пока отсутствует.</li>
-    <li>— Дата релиза: не назначена.</li>
-    <li>— SHA-256: будет опубликован после выпуска.</li>
+    <li>— Версия: 1.3.0 · Android applicationId: <code>ru.gdedver.app</code>.</li>
+    <li>— CI: <a href="https://github.com/akkapopabg2003-lgtm/gde-dver/actions/runs/46832143218">сборка № 184 — успешно</a>.</li>
+    <li>— APK внутри артефакта: 4 286 342 байта.</li>
+    <li>— SHA-256 APK: <code>6ed9c7b84fb7c8021c92f1a80549089db126e9c8700671cdf29c0438dec77bf2</code>.</li>
+    <li>— Постоянная прямая ссылка на APK: будет добавлена после публикации релиза.</li>
     <li>— Изменения: фиксируются в <a href="../reports/v1.3-changelog.md">журнале версии 1.3</a>.</li>
   </ul>
 </div>
