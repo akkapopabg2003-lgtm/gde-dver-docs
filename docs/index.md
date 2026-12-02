@@ -6,7 +6,7 @@
     <h1 class="gd-wordmark">ГДЕ<br><em>ДВЕРЬ?</em><span class="gd-wordmark-dot">.</span></h1>
     <p class="gd-hero-copy">Место, где общение, идеи и повседневная жизнь<br class="gd-desktop"> собираются в одну цифровую среду.</p>
     <div class="gd-hero-actions">
-      <a class="gd-button gd-button-red" href="plans/v1.3-roadmap/">Исследовать проект <span>↗</span></a>
+      <a class="gd-button gd-button-red" href="plans/v1.3.3-roadmap/">Исследовать проект <span>↗</span></a>
       <a class="gd-button gd-button-ghost" href="installation/">Установка <span>↓</span></a>
     </div>
   </div>
@@ -39,8 +39,8 @@
 </section>
 
 <section class="gd-release gd-reveal">
-  <div class="gd-release-stamp">VERSION<br><strong>1.3</strong></div>
-  <div class="gd-release-copy"><p class="gd-eyebrow">[ 003 / THE NEXT CHAPTER ]</p><h2>Следующая глава<br><span>уже пишется.</span></h2><p>Новая архитектура, новый интерфейс и большой путь к собственной платформе. Здесь можно следить за каждым решением и изменением.</p><a class="gd-text-link" href="reports/v1.3-changelog/">СЛЕДИТЬ ЗА ИЗМЕНЕНИЯМИ <span>↗</span></a></div>
+  <div class="gd-release-stamp">VERSION<br><strong>1.3.3</strong></div>
+  <div class="gd-release-copy"><p class="gd-eyebrow">[ 003 / THE NEXT CHAPTER ]</p><h2>Следующая глава<br><span>уже пишется.</span></h2><p>В разработке — версия 1.3.3: комплексное обновление оформления, профиля и мессенджера. Новые платформенные функции будут добавляться отдельными этапами.</p><a class="gd-text-link" href="reports/v1.3-changelog/">СЛЕДИТЬ ЗА ИЗМЕНЕНИЯМИ <span>↗</span></a></div>
   <div class="gd-release-art" aria-hidden="true"><div class="gd-ring gd-ring-a"></div><div class="gd-ring gd-ring-b"></div><div class="gd-ring gd-ring-c"></div><span>1.3</span></div>
 </section>
 
