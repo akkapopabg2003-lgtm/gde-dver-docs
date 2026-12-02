@@ -1,4 +1,4 @@
-name: Publish documentation
+name: Publish LÚHARI ¾ website
 
 on:
   push:
