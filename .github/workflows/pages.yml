@@ -10,6 +10,9 @@ permissions:
   pages: write
   id-token: write
 
+env:
+  NO_MKDOCS_2_WARNING: "1"
+
 concurrency:
   group: pages
   cancel-in-progress: true
