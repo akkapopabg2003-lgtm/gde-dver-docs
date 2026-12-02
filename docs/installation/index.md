@@ -2,7 +2,7 @@
 
 # Установка «Где дверь?»
 
-<div class="gd-doc-status gd-status-warning"><span class="gd-status-dot"></span><div><strong>Публичный APK 1.3 пока не опубликован</strong><small>Работа над новой версией продолжается. Не устанавливай случайные тестовые сборки вместо релиза.</small></div></div>
+<div class="gd-doc-status gd-status-warning"><span class="gd-status-dot"></span><div><strong>Публичный APK 1.3 пока не опубликован</strong><small>После последних изменений проекта запрошена новая CI-сборка. Её результат и APK ещё нужно подтвердить; старый артефакт не считается актуальным релизом.</small></div></div>
 
 ## Архив версий
 
@@ -26,13 +26,13 @@
 ### Версия 1.3.0
 
 <div class="gd-release-card gd-release-card-next">
-  <div class="gd-release-card-head"><span class="gd-version">1.3.0</span><span class="gd-status-chip">CI: успешно · публичный релиз ожидает проверок</span></div>
-  <p>Новая линия приложения. Первая Android-сборка 1.3.0 успешно создана в CI; APK извлечён из артефакта и проверен как Android package. Публичный релиз пока не опубликован: впереди проверка установки и основных сценариев.</p>
+  <div class="gd-release-card-head"><span class="gd-version">1.3.0</span><span class="gd-status-chip">Новая CI-сборка ожидает проверки</span></div>
+  <p>Номер версии приложения установлен как 1.3.0. Предыдущая сборка этой линии проходила CI, но после последних изменений исходного кода требуется повторная сборка. До подтверждения результата и проверки APK постоянная ссылка на скачивание не публикуется.</p>
   <ul>
     <li>— Версия: 1.3.0 · Android applicationId: <code>ru.gdedver.app</code>.</li>
-    <li>— CI: <a href="https://github.com/akkapopabg2003-lgtm/gde-dver/actions/runs/46832143218">сборка № 184 — успешно</a>.</li>
-    <li>— APK внутри артефакта: 4 286 342 байта.</li>
-    <li>— SHA-256 APK: <code>6ed9c7b84fb7c8021c92f1a80549089db126e9c8700671cdf29c0438dec77bf2</code>.</li>
+    <li>— Последняя сборка: результат после обновления проекта ожидает проверки в GitHub Actions.</li>
+    <li>— Размер и SHA-256 нового APK: будут внесены после получения и проверки актуального артефакта.</li>
+    
     <li>— Постоянная прямая ссылка на APK: будет добавлена после публикации релиза.</li>
     <li>— Изменения: фиксируются в <a href="../reports/v1.3-changelog.md">журнале версии 1.3</a>.</li>
   </ul>
