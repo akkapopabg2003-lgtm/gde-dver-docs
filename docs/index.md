@@ -3,22 +3,22 @@
   <div class="lh-home-main">
     <p class="lh-overline">THE BRAND BEHIND THE PRODUCTS</p>
     <h1 class="lh-wordmark">LÚHARI <span>¾</span></h1>
-    <p class="lh-tagline">Три имени. Одна общая история.<br><strong>Три видимые части LÚHARI.</strong></p>
-    <p class="lh-lead">LÚHARI ¾ — самостоятельный технологический бренд. Здесь рождаются цифровые продукты, сервисы и новые идеи. У каждого проекта своё назначение, но источник и единая философия — LÚHARI.</p>
+    <p class="lh-tagline">Три четверти пути. Открытое будущее.<br><strong>¾ — символ постоянного развития.</strong></p>
+    <p class="lh-lead">LÚHARI ¾ — самостоятельный технологический бренд. Здесь рождаются цифровые продукты, сервисы и новые идеи. У каждого проекта своё назначение, а бренд объединяет их общей философией движения вперёд.</p>
     <a class="lh-primary-link" href="luhari/">ИСТОРИЯ И ФИЛОСОФИЯ БРЕНДА <span>↗</span></a>
   </div>
-  <div class="lh-home-bottom"><span>LÚHARI ¾</span><span>KATYA / OLESYA / POLINA / ONE STORY</span><a href="#philosophy">ИССЛЕДОВАТЬ ↓</a></div>
+  <div class="lh-home-bottom"><span>LÚHARI ¾</span><span>BUILT ON EXPERIENCE / OPEN TO WHAT'S NEXT</span><a href="#philosophy">ИССЛЕДОВАТЬ ↓</a></div>
 </div>
 
 <section class="lh-philosophy" id="philosophy">
   <p class="lh-index">01 — ФИЛОСОФИЯ LÚHARI ¾</p>
-  <div class="lh-philosophy-heading"><h2>Четыре части.<br><span>Открытое будущее.</span></h2><p>Три видимые части символа — Катя, Олеся и Полина. Каждая самостоятельна, но вместе они образуют LÚHARI. Четвёртая часть остаётся скрытой — личной отсылкой к общей истории, а не публичным обозначением ещё одного основателя.</p></div>
+  <div class="lh-philosophy-heading"><h2>Три четверти пути.<br><span>Одна — впереди.</span></h2><p>¾ — символ постоянного развития. Три четверти отражают уже созданную основу, пройденный путь и достигнутые результаты. Оставшаяся четверть — пространство для будущих идей, открытий и проектов. Это не знак незавершённости, а открытость новым возможностям.</p></div>
   <div class="lh-quarters">
-    <article><b>01 / КАТЯ</b><h3>Один из трёх истоков.</h3><p>Самостоятельный взгляд, характер и часть общей истории, из которой вырос LÚHARI.</p></article>
-    <article><b>02 / ОЛЕСЯ</b><h3>Второй исток.</h3><p>Собственный голос и путь, ставшие частью общего замысла.</p></article>
-    <article><b>03 / ПОЛИНА</b><h3>Третья видимая часть.</h3><p>Ещё одна самостоятельная личность и важная часть истории LÚHARI.</p></article>
+    <article><b>01 / ОСНОВА</b><h3>То, что уже создано.</h3><p>Идеи, решения и фундамент, на котором строится дальнейшее развитие бренда.</p></article>
+    <article><b>02 / ПУТЬ</b><h3>Опыт, который накоплен.</h3><p>Пройденные этапы, полученные знания и движение, которое формирует LÚHARI.</p></article>
+    <article><b>03 / РЕЗУЛЬТАТ</b><h3>То, чего удалось достичь.</h3><p>Реализованные проекты и результаты, которые становятся отправной точкой для следующего шага.</p></article>
   </div>
-  <p class="lh-quote">«Три видимые части. Одна общая история. И одна связь, оставленная внутри символа».</p>
+  <p class="lh-quote">«Три четверти — уже пройденный путь. Одна четверть — возможности, которые ещё впереди».</p>
 </section>
 
 <section class="lh-brand-work">
@@ -37,4 +37,4 @@
   <h2>Бренд начинается<br><span>с идеи. Продолжается делом.</span></h2>
   <div class="lh-more-links"><a href="luhari/"><b>01</b> История LÚHARI <span>↗</span></a><a href="luhari/about/"><b>02</b> О бренде <span>↗</span></a><a href="luhari/identity/"><b>03</b> Символика и стиль <span>↗</span></a><a href="luhari/principles/"><b>04</b> Принципы <span>↗</span></a><a href="projects/"><b>05</b> Продукты LÚHARI <span>↗</span></a></div>
 </section>
-<footer class="lh-footer"><div class="lh-footer-mark">LÚHARI <span>¾</span></div><p>THREE VISIBLE. ONE WITHIN. THREE FOUNDATIONS. ONE HIDDEN CONNECTION.</p><small>Официальный сайт LÚHARI ¾ · 2026</small><a href="#top">↑</a></footer>
+<footer class="lh-footer"><div class="lh-footer-mark">LÚHARI <span>¾</span></div><p>THREE QUARTERS BUILT. ONE QUARTER OPEN.</p><small>Официальный сайт LÚHARI ¾ · 2026</small><a href="#top">↑</a></footer>
