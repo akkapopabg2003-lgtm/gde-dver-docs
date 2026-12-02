@@ -242,3 +242,28 @@ html{scroll-behavior:smooth;scroll-padding-top:5rem}
  .gd-reveal{opacity:1;transform:none;transition:none}
  .gd-doc-card,.gd-doc-status,.gd-release-card,.md-typeset .md-button{transition:none}
 }
+
+
+/* LÚHARI ¾ brand layer — consistent on every page, not only the homepage */
+:root{--luhari-red:#ed2638;--luhari-black:#0b0b0d}
+.md-header{min-height:3.1rem}
+.md-header__topic .md-ellipsis{font-weight:900;letter-spacing:.045em}
+.md-header__topic .md-ellipsis:before{content:"LÚHARI ¾";color:#fff}
+.md-header__topic .md-ellipsis{font-size:0}
+.md-header__topic .md-ellipsis:before{font-size:1rem}
+.md-tabs__link{font-size:.72rem;text-transform:uppercase;letter-spacing:.075em}
+.md-tabs__item--active .md-tabs__link{color:#ff6672!important;border-bottom:2px solid #ed2638}
+body:not(:has(.gd-hero)) .md-content__inner{position:relative}
+body:not(:has(.gd-hero)) .md-content__inner:before{content:"LÚHARI ¾  /  INDEPENDENT TECHNOLOGY HOUSE";display:block;margin:0 0 17px;padding:12px 15px;background:linear-gradient(100deg,#0b0b0d,#211316);border-left:3px solid #ed2638;color:#f5f2f3;font-size:9px;font-weight:900;letter-spacing:.19em}
+body:not(:has(.gd-hero)) .md-content__inner>h1:first-of-type{margin-top:0}
+body:not(:has(.gd-hero)) .md-content__inner>.gd-doc-hero{margin-top:0}
+.md-sidebar{border-color:var(--gd-line)}
+.md-nav__title{font-weight:900;letter-spacing:.04em}
+.md-typeset .admonition-title{font-weight:850}
+.md-typeset .gd-doc-hero{border-radius:2px}
+.md-typeset .gd-doc-hero .gd-doc-topline{color:#c7c0c3}
+.md-typeset .gd-doc-hero .gd-doc-kicker{color:#ff6672!important}
+@media(max-width:600px){
+ body:not(:has(.gd-hero)) .md-content__inner:before{font-size:8px;letter-spacing:.12em;padding:11px 12px}
+ .md-content__inner{padding-inline:.25rem}
+}
