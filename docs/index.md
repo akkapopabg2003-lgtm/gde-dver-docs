@@ -55,6 +55,19 @@
   </div>
 </section>
 
+
+<section class="gd-intro gd-reveal">
+  <div class="gd-section-index">[ 005 / BRAND IDENTITY ]</div>
+  <div><p class="gd-eyebrow">ТЕХНОЛОГИЧЕСКИЙ БРЕНД</p><h2>LÚHARI <span>¾</span></h2></div>
+  <p class="gd-intro-text">LÚHARI ¾ — фирменная технологическая идентичность, под которой развивается «Где дверь?» и будущие цифровые продукты. Её образ — архитектурная открытая дверь, путь к новым возможностям и личная философия трёх основательниц с одной скрытой частью общей истории.</p>
+</section>
+
+<section class="gd-release gd-reveal">
+  <div class="gd-release-stamp">BRAND<br><strong>¾</strong></div>
+  <div class="gd-release-copy"><p class="gd-eyebrow">[ 006 / LÚHARI IDENTITY ]</p><h2>Три основы.<br><span>Единое видение.</span></h2><p>Чёрный, глубокий красный и металлический серебристый. Открытая дверь и следы, ведущие к ней. Узнай философию названия, символику и принципы фирменного стиля.</p><a class="gd-text-link" href="luhari/">ИСТОРИЯ И СИМВОЛИКА LÚHARI ¾ <span>↗</span></a></div>
+  <div class="gd-release-art" aria-hidden="true"><div class="gd-ring gd-ring-a"></div><div class="gd-ring gd-ring-b"></div><div class="gd-ring gd-ring-c"></div><span>¾</span></div>
+</section>
+
 <footer class="gd-footer">
   <div class="gd-footer-mark">ГД<span>Д</span>?</div>
   <div><p>СВОЯ СИСТЕМА. СВОИ ПРАВИЛА. СВОЯ ДВЕРЬ.</p><span>«Где дверь?» — проект в развитии · 2026</span></div>
