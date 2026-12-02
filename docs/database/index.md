@@ -116,3 +116,10 @@
 - Пользовательская палитра хранится в `profiles.settings.appearance`: `background`, `surface`, `accent`, `text`, `bubbleRadius`, `fontScale`.
 - Выбранный вариант темы хранится в `profiles.settings.theme`.
 - Настройки принадлежат профилю пользователя и загружаются после авторизации.
+
+
+## Персональное оформление чатов
+
+- `profiles.settings.chatWallpapers[chat_id]` — персональные обои конкретного чата.
+- `profiles.settings.chatAppearance[chat_id]` — персональные цвета исходящих/входящих пузырей и `bubbleRadius`.
+- Эти параметры принадлежат конкретному пользователю; они не меняют внешний вид переписки у других участников.
