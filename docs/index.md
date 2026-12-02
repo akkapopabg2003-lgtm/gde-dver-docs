@@ -23,16 +23,16 @@
 <section class="gd-module-section">
   <div class="gd-section-heading gd-reveal"><div><p class="gd-eyebrow">[ 002 / EXPLORE ]</p><h2>Четыре двери.<br><span>Одна система.</span></h2></div><p>Выбери направление —<br>и загляни внутрь.</p></div>
   <div class="gd-module-grid">
-    <a class="gd-module gd-module-feature gd-reveal" href="plans/v1.3-roadmap/#3-лентa">
+    <a class="gd-module gd-module-feature gd-reveal" href="plans/v1.3-roadmap/#feed">
       <span class="gd-module-no">01 / SOCIAL</span><span class="gd-module-symbol">↗</span><div><h3>Лента</h3><p>Публикации, фото, видео, подписки и сообщества.</p></div><span class="gd-module-link">ОТКРЫТЬ РАЗДЕЛ ↗</span>
     </a>
-    <a class="gd-module gd-reveal" href="plans/v1.3-roadmap/#4-мессенджер">
+    <a class="gd-module gd-reveal" href="plans/v1.3-roadmap/#messenger">
       <span class="gd-module-no">02 / MESSENGER</span><span class="gd-module-symbol">⌁</span><div><h3>Чат</h3><p>Личные диалоги, группы, каналы и приватность.</p></div><span class="gd-module-link">ОТКРЫТЬ РАЗДЕЛ ↗</span>
     </a>
-    <a class="gd-module gd-reveal" href="plans/v1.3-roadmap/#9-приложения-и-каталог">
+    <a class="gd-module gd-reveal" href="plans/v1.3-roadmap/#apps">
       <span class="gd-module-no">03 / TOOLS</span><span class="gd-module-symbol">✳</span><div><h3>Приложения</h3><p>Музыка, календарь, финансы, заметки и пространства.</p></div><span class="gd-module-link">ОТКРЫТЬ РАЗДЕЛ ↗</span>
     </a>
-    <a class="gd-module gd-module-profile gd-reveal" href="plans/v1.3-roadmap/#6-профиль-и-социальные-связи">
+    <a class="gd-module gd-module-profile gd-reveal" href="plans/v1.3-roadmap/#profile">
       <span class="gd-module-no">04 / IDENTITY</span><span class="gd-module-symbol">◉</span><div><h3>Профиль</h3><p>Твоя страница, твои правила и свобода оформления.</p></div><span class="gd-module-link">ОТКРЫТЬ РАЗДЕЛ ↗</span>
     </a>
   </div>
