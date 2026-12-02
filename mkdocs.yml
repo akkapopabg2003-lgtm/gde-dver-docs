@@ -37,9 +37,9 @@ nav:
       - История бренда: luhari/index.md
       - Символика: luhari/identity.md
       - Принципы: luhari/principles.md
-  - Проекты:
-      - Обзор проектов: projects/index.md
-      - Где дверь?:
+  - Продукты:
+      - Портфель LÚHARI: projects/index.md
+      - Первый продукт — Где дверь?:
           - О продукте: projects/about-gde-dver.md
           - Скачать: installation/index.md
           - Журнал изменений: reports/v1.3-changelog.md
