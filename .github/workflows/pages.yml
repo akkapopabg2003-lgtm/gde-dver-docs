@@ -56,3 +56,5 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+# Deployment trigger refreshed for the current LÚHARI site revision.
