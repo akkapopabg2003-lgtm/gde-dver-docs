@@ -1,40 +1,43 @@
-<div class="lh-home" id="top">
-  <div class="lh-home-top"><span>INDEPENDENT TECHNOLOGY HOUSE</span><span class="lh-status"><i></i> OFFICIAL BRAND SITE</span></div>
-  <div class="lh-home-main">
-    <p class="lh-overline">THE BRAND BEHIND THE PRODUCTS</p>
-    <h1 class="lh-wordmark">LÚHARI <span>¾</span></h1>
-    <p class="lh-tagline">Три четверти пути. Открытое будущее.<br><strong>¾ — символ постоянного развития.</strong></p>
-    <p class="lh-lead">LÚHARI ¾ — самостоятельный технологический бренд. Здесь рождаются цифровые продукты, сервисы и новые идеи. У каждого проекта своё назначение, а бренд объединяет их общей философией движения вперёд.</p>
-    <a class="lh-primary-link" href="luhari/">ИСТОРИЯ И ФИЛОСОФИЯ БРЕНДА <span>↗</span></a>
+<div class="gd-hero" id="top">
+  <div class="gd-hero-noise" aria-hidden="true"></div>
+  <div class="gd-hero-topline"><span>INDEPENDENT TECHNOLOGY BRAND</span><span class="gd-live"><i></i> LÚHARI ¾</span></div>
+  <div class="gd-hero-main">
+    <div class="gd-kicker"><span class="gd-kicker-line"></span> TECHNOLOGY / DIGITAL PRODUCTS / INNOVATION</div>
+    <h1 class="gd-wordmark">LÚHARI<br><em>¾</em><span class="gd-wordmark-dot">.</span></h1>
+    <p class="gd-hero-copy">Технологический бренд, который разрабатывает программные продукты, цифровые сервисы и собственные онлайн-платформы.</p>
+    <div class="gd-hero-actions"><a class="gd-button gd-button-red" href="luhari/">О бренде LÚHARI <span>↗</span></a><a class="gd-button gd-button-ghost" href="#products">Что мы создаём <span>↓</span></a></div>
   </div>
-  <div class="lh-home-bottom"><span>LÚHARI ¾</span><span>BUILT ON EXPERIENCE / OPEN TO WHAT'S NEXT</span><a href="#philosophy">ИССЛЕДОВАТЬ ↓</a></div>
+  <div class="gd-hero-bottom"><span>INDEPENDENT TECHNOLOGY HOUSE</span><span>BRAND / ¾</span><span>SCROLL TO EXPLORE ↓</span></div>
+  <div class="gd-orbit gd-orbit-one" aria-hidden="true"></div><div class="gd-orbit gd-orbit-two" aria-hidden="true"></div>
 </div>
 
-<section class="lh-philosophy" id="philosophy">
-  <p class="lh-index">01 — ФИЛОСОФИЯ LÚHARI ¾</p>
-  <div class="lh-philosophy-heading"><h2>Три четверти пути.<br><span>Одна — впереди.</span></h2><p>¾ — символ постоянного развития. Три четверти отражают уже созданную основу, пройденный путь и достигнутые результаты. Оставшаяся четверть — пространство для будущих идей, открытий и проектов. Это не знак незавершённости, а открытость новым возможностям.</p></div>
-  <div class="lh-quarters">
-    <article><b>01 / ОСНОВА</b><h3>То, что уже создано.</h3><p>Идеи, решения и фундамент, на котором строится дальнейшее развитие бренда.</p></article>
-    <article><b>02 / ПУТЬ</b><h3>Опыт, который накоплен.</h3><p>Пройденные этапы, полученные знания и движение, которое формирует LÚHARI.</p></article>
-    <article><b>03 / РЕЗУЛЬТАТ</b><h3>То, чего удалось достичь.</h3><p>Реализованные проекты и результаты, которые становятся отправной точкой для следующего шага.</p></article>
+<section class="gd-intro gd-reveal">
+  <div class="gd-section-index">[ 001 / THE BRAND ]</div>
+  <div><p class="gd-eyebrow">LÚHARI ¾</p><h2>Создаём технологии.<br><span>Открываем возможности.</span></h2></div>
+  <p class="gd-intro-text">LÚHARI ¾ — самостоятельный технологический бренд. Мы разрабатываем цифровые продукты: мобильные приложения, коммуникационные платформы, онлайн-сервисы и инструменты для повседневных задач. У каждого продукта — собственная задача и узнаваемая идентичность LÚHARI.</p>
+</section>
+
+<section class="gd-module-section" id="products">
+  <div class="gd-section-heading gd-reveal"><div><p class="gd-eyebrow">[ 002 / WHAT WE CREATE ]</p><h2>Что создаёт<br><span>LÚHARI ¾.</span></h2></div><p>Не одна программа.<br>Бренд цифровых продуктов.</p></div>
+  <div class="gd-module-grid">
+    <a class="gd-module gd-module-feature gd-reveal" href="projects/"><span class="gd-module-no">01 / SOFTWARE</span><span class="gd-module-symbol">⌘</span><div><h3>Программные продукты</h3><p>Мобильные приложения и программные решения для повседневных задач.</p></div><span class="gd-module-link">НАПРАВЛЕНИЕ ↗</span></a>
+    <a class="gd-module gd-reveal" href="projects/"><span class="gd-module-no">02 / PLATFORMS</span><span class="gd-module-symbol">◈</span><div><h3>Цифровые платформы</h3><p>Онлайн-среды для общения, взаимодействия и сообществ.</p></div><span class="gd-module-link">НАПРАВЛЕНИЕ ↗</span></a>
+    <a class="gd-module gd-reveal" href="projects/"><span class="gd-module-no">03 / SERVICES</span><span class="gd-module-symbol">✳</span><div><h3>Онлайн-сервисы</h3><p>Цифровые инструменты, упрощающие повседневные процессы.</p></div><span class="gd-module-link">НАПРАВЛЕНИЕ ↗</span></a>
+    <a class="gd-module gd-module-profile gd-reveal" href="luhari/identity/"><span class="gd-module-no">04 / EXPERIENCE</span><span class="gd-module-symbol">⌁</span><div><h3>Цифровой опыт</h3><p>Интерфейсы, персонализация, доступность и внимание к деталям.</p></div><span class="gd-module-link">НАШ ПОДХОД ↗</span></a>
   </div>
-  <p class="lh-quote">«Три четверти — уже пройденный путь. Одна четверть — возможности, которые ещё впереди».</p>
+  <p class="gd-intro-text">Это направления деятельности LÚHARI, а не список уже выпущенных продуктов. Новые проекты будут представлены отдельно по мере их создания.</p>
 </section>
 
-<section class="lh-brand-work">
-  <div><p class="lh-index">02 — ЧЕМ ЗАНИМАЕТСЯ LÚHARI</p><h2>Один бренд.<br><span>Множество направлений.</span></h2><p>LÚHARI объединяет разработку программных продуктов, цифровых платформ, онлайн-сервисов и удобных цифровых инструментов. Это направления развития бренда, а не заявление о том, что все эти продукты уже выпущены.</p></div>
-  <div class="lh-work-list"><div><b>01</b><span>Программные продукты</span><small>Мобильные приложения и программные решения</small></div><div><b>02</b><span>Цифровые платформы</span><small>Среды для общения и взаимодействия</small></div><div><b>03</b><span>Онлайн-сервисы</span><small>Инструменты для повседневных задач</small></div><div><b>04</b><span>Цифровой опыт</span><small>Интерфейсы, персонализация и доступность</small></div></div>
+<section class="gd-release gd-reveal">
+  <div class="gd-release-stamp">PRODUCT<br><strong>01</strong></div>
+  <div class="gd-release-copy"><p class="gd-eyebrow">[ 003 / FIRST PRODUCT ]</p><h2>Первый продукт<br><span>«Где дверь?»</span></h2><p>Мобильный мессенджер и цифровая среда для общения. Это первый публично развиваемый продукт LÚHARI ¾ — один из проектов бренда, а не сам бренд целиком.</p><a class="gd-text-link" href="projects/about-gde-dver/">ОТКРЫТЬ СТРАНИЦУ ПРОДУКТА <span>↗</span></a></div>
+  <div class="gd-release-art" aria-hidden="true"><div class="gd-ring gd-ring-a"></div><div class="gd-ring gd-ring-b"></div><div class="gd-ring gd-ring-c"></div><span>01</span></div>
 </section>
 
-<section class="lh-product">
-  <div class="lh-product-label"><span>ПЕРВЫЙ ПРОДУКТ LÚHARI</span><strong>PRODUCT 01</strong></div>
-  <div class="lh-product-main"><p class="lh-index">03 — ПРОДУКТЫ БРЕНДА</p><h2>«Где дверь?»</h2><p>Первый публично развиваемый продукт LÚHARI — мессенджер и цифровое пространство для общения. Он развивается под собственным названием и визуальным стилем, оставаясь частью экосистемы LÚHARI.</p><a href="projects/about-gde-dver/">О ПРОДУКТЕ «ГДЕ ДВЕРЬ?» <span>↗</span></a></div>
-  <div class="lh-product-symbol">¾</div>
+<section class="gd-archive gd-reveal">
+  <div><p class="gd-eyebrow">[ 004 / BRAND & PROJECTS ]</p><h2>Бренд.<br><span>Продукты. Развитие.</span></h2><p class="gd-archive-copy">История LÚHARI ¾, его принципы, направления и портфель проектов. Техническая документация и загрузки относятся к конкретному продукту.</p></div>
+  <div class="gd-archive-links">
+    <a href="luhari/"><span>01</span><strong>История бренда</strong><i>↗</i></a><a href="luhari/about/"><span>02</span><strong>О LÚHARI ¾</strong><i>↗</i></a><a href="luhari/principles/"><span>03</span><strong>Принципы и подход</strong><i>↗</i></a><a href="projects/"><span>04</span><strong>Портфель проектов</strong><i>↗</i></a><a href="installation/"><span>05</span><strong>Где дверь? — установка</strong><i>↗</i></a>
+  </div>
 </section>
-
-<section class="lh-more">
-  <p class="lh-index">04 — МИР LÚHARI</p>
-  <h2>Бренд начинается<br><span>с идеи. Продолжается делом.</span></h2>
-  <div class="lh-more-links"><a href="luhari/"><b>01</b> История LÚHARI <span>↗</span></a><a href="luhari/about/"><b>02</b> О бренде <span>↗</span></a><a href="luhari/identity/"><b>03</b> Символика и стиль <span>↗</span></a><a href="luhari/principles/"><b>04</b> Принципы <span>↗</span></a><a href="projects/"><b>05</b> Продукты LÚHARI <span>↗</span></a></div>
-</section>
-<footer class="lh-footer"><div class="lh-footer-mark">LÚHARI <span>¾</span></div><p>THREE QUARTERS BUILT. ONE QUARTER OPEN.</p><small>Официальный сайт LÚHARI ¾ · 2026</small><a href="#top">↑</a></footer>
+<footer class="gd-footer"><div class="gd-footer-mark">LÚ<span>H</span>¾</div><div><p>THREE FOUNDATIONS. ONE VISION. AN OPEN FUTURE.</p><span>LÚHARI ¾ · технологический бренд · 2026</span></div><a href="#top" class="gd-back-top" aria-label="Наверх">↑</a></footer>
